@@ -1,4 +1,13 @@
-# Ääries
+---
+title: Ääries
+aliases: Äärie'i
+tags: beings
+description: >
+  Beings with the highest known level of understanding on Äen'e.
+  Only a little is known about these beings but two are known to Inhabit the Galaxy.
+created: 2026-12-29
+modified: 2026-12-29
+---
 
 Ääries (top. Äärie'i) are beings with the highest known level
 of understanding on [Äen'e](../universe/aene.md). Two Ääries
