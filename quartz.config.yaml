@@ -216,7 +216,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/saunakatti/worldbuilding/
-        Saunakatti: https://saunakatti.github.io/index
+        Saunakatti: "https://saunakatti.github.io/index.html"
       message: Content by Saunakatti &copy; 2026
     layout:
       position: footer
